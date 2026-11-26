@@ -9,25 +9,21 @@
 
 START get_item
 
-    # TODO 1: Identify the information the get-item process needs.
-    # Consider the current room, item in that room, and player's inventory.
+    INPUT current_room
+    INPUT item_in_room
+    INPUT player_inventory
 
-    # TODO 2: Prompt for and receive the player's get-item command.
+    INPUT requested_item
 
-    # TODO 3: Validate whether the requested item is available in the current
-    # room. Show the decision clearly.
+    IF requested_item is available in current_room THEN
+        ADD requested_item TO player_inventory
+        REMOVE requested_item FROM current_room
+        OUTPUT "You picked up the " requested_item
+    ELSE
+        OUTPUT "That item is not available in this room."
+    END IF
 
-    # TODO 4: Describe what happens when the item request is valid.
-    # Include the inventory update and player output.
-
-    # TODO 5: Describe what happens when the item request is invalid.
-    # Include the output the player should receive.
-
-    # TODO 6: Show how the process returns to or continues the larger gameplay
-    # loop after the command is handled.
+    RETURN TO main game loop
 
 END get_item
-
-
-# References
 
