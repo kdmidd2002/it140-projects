@@ -3,9 +3,14 @@
 # A dictionary for the simplified dragon text game.
 # The dictionary links a room to other rooms.
 rooms = {
-    "Great Hall": {"south": "Bedroom"},
-    "Bedroom": {"north": "Great Hall", "east": "Cellar"},
-    "Cellar": {"west": "Bedroom"},
+    "Start Room": {"south": "Laboratory", east: "Airlock 1"},
+    "Airlock 1": {"south": "Galley", "east": "Control Room"},
+    "Laboratory": {"east": "Galley", north: "Start Room"},
+    "Galley": {"east", "west", "north"}
+    "Control Room": {"west", "south"}
+    "Common/Rec Room": {"west", "north", "south"}
+    "Storage Room": {"north", "south"}
+    "Villain Room": {"north", "south"}
 }
 
 
